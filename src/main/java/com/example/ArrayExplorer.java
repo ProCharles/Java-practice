@@ -24,6 +24,12 @@ public class ArrayExplorer {
         String[] friends = {"Charles", "Liam", "Oreo", "Jenny"};
 
         //Access elements
-        System.out.println("My first friend:" +  friends[0]);
+        System.out.println("My first friend:" + friends[0]);
+
+        //loop though all element
+        System.out.println("\n My Friends: ");
+        for (String friend : friends) { //enhanced for loop
+            System.out.println(" " + friend);
+        }
     }
 }
