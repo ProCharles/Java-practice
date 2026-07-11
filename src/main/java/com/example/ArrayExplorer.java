@@ -31,5 +31,21 @@ public class ArrayExplorer {
         for (String friend : friends) { //enhanced for loop
             System.out.println(" " + friend);
         }
+
+
+        //Arrays of numbers
+        int[] numbers = new int[5];  //empty array of size 5
+        numbers[0] = 10;
+        numbers[1] = 20;
+        numbers[2] = 25;
+        numbers[3] = 54;
+        numbers[4] = 69;
+
+        //Sum all numbers
+        int sum = 0;
+        for (int num : numbers) {
+            sum += num;
+        }
+        System.out.println("\n Sum of numbers: " + sum);
     }
 }
